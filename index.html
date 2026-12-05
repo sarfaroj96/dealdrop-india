@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DealDrop India — Daily Verified Shopping Deals &amp; Price Drops on Telegram</title>
+  <meta name="description" content="DealDrop India Telegram channel join karein aur paayein fashion, electronics, gadgets aur home products par 50–80% tak ke verified deals aur flash price drops." />
+  <meta name="theme-color" content="#0b1f44" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DealDrop India — Rozana Verified Deals &amp; 50–80% Price Drops" />
+  <meta property="og:description" content="Fashion, Electronics, Gadgets &amp; Home products par instant Telegram deal alerts. 100% free join karein." />
+
+  <!-- Preload Hero Images -->
+  <link rel="preload" as="image" href="assets/electronics.webp" />
+  <link rel="preload" as="image" href="assets/fashion.webp" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Setup (Optional: Paste your Meta Pixel ID below to track Lead clicks) -->
+  <script>
+    const META_PIXEL_ID = ""; // Example: "123456789012345"
+    (function () {
+      if (!META_PIXEL_ID) return;
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(f,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', META_PIXEL_ID);
+      fbq('track', 'PageView');
+    })();
+
+    function trackTelegramJoin(placement) {
+      if (typeof window.fbq === "function") {
+        window.fbq("track", "Lead", {
+          content_name: "DealDrop India Telegram Join",
+          content_category: placement || "CTA"
+        });
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0b1f44;
+      --navy-mid: #143268;
+      --navy-soft: #eef3fb;
+      --orange: #f97316;
+      --orange-hover: #ea580c;
+      --orange-soft: #fff7ed;
+      --orange-border: #fed7aa;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --green: #16a34a;
+      --green-soft: #dcfce7;
+      --shadow-sm: 0 2px 10px rgba(11, 31, 68, 0.05);
+      --shadow-md: 0 12px 32px rgba(11, 31, 68, 0.08);
+      --shadow-orange: 0 10px 24px rgba(249, 115, 22, 0.28);
+      --radius: 16px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top Announcement Strip */
+    .top-strip {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 8px 14px;
+      letter-spacing: 0.01em;
+    }
+    .top-strip span {
+      color: #fdba74;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.12rem;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      display: grid;
+      place-items: center;
+      position: relative;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(11, 31, 68, 0.18);
+    }
+    .brand-icon::after {
+      content: "";
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      background: var(--orange);
+      border: 2px solid #ffffff;
+    }
+    .brand-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--orange-hover);
+      background: var(--orange-soft);
+      border: 1px solid var(--orange-border);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* Reusable CTA Buttons */
+    .btn-tg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: linear-gradient(180deg, #fb923c 0%, var(--orange) 100%);
+      color: #ffffff;
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 12px;
+      padding: 15px 26px;
+      font-size: 1.02rem;
+      box-shadow: var(--shadow-orange);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-tg:hover {
+      background: linear-gradient(180deg, var(--orange) 0%, var(--orange-hover) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(249, 115, 22, 0.34);
+    }
+    .btn-tg:active {
+      transform: translateY(0);
+    }
+    .btn-tg-sm {
+      padding: 9px 16px;
+      font-size: 0.86rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.24);
+    }
+    .btn-tg-navy {
+      background: var(--navy);
+      box-shadow: 0 8px 20px rgba(11, 31, 68, 0.2);
+    }
+    .btn-tg-navy:hover {
+      background: var(--navy-mid);
+      box-shadow: 0 12px 24px rgba(11, 31, 68, 0.28);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 28px 0 42px;
+      background:
+        radial-gradient(640px 260px at 85% 0%, rgba(249, 115, 22, 0.08), transparent 70%),
+        radial-gradient(560px 280px at 10% 10%, rgba(11, 31, 68, 0.05), transparent 70%),
+        #ffffff;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      border: 1px solid #dbe6f8;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--green);
+      box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(22, 163, 74, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+    }
+    .hero h1 {
+      font-size: clamp(1.9rem, 4.1vw, 3rem);
+      line-height: 1.14;
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+    .hero h1 .accent {
+      color: var(--orange);
+    }
+    .hero-sub {
+      font-size: 1.01rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 20px;
+    }
+    .hero-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .micro-trust {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .micro-trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .trust-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      max-width: 520px;
+    }
+    .stat-box strong {
+      display: block;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .stat-box span {
+      font-size: 0.77rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Hero Right Column: Visual Product Mosaic + Live Sample Card */
+    .hero-visual-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .hero-mosaic {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .mosaic-tile {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+      aspect-ratio: 1 / 1;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .mosaic-tile:hover {
+      transform: translateY(-3px);
+      border-color: var(--orange);
+    }
+    .mosaic-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .mosaic-tag {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(11, 31, 68, 0.88);
+      color: #ffffff;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+    .mosaic-tag.orange {
+      background: var(--orange);
+    }
+
+    /* Hero Preview Card (Telegram Alert Mockup) */
+    .preview-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    .preview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .preview-channel {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .preview-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.82rem;
+      display: grid;
+      place-items: center;
+    }
+    .preview-title {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+    .preview-handle {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    .badge-sample {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--navy-soft);
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .alert-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+    .alert-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .alert-item:hover {
+      border-color: var(--orange);
+      transform: translateX(2px);
+    }
+    .alert-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .alert-meta {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .alert-price {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .price-now {
+      display: block;
+      font-size: 0.93rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .price-off {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    /* Section Commons */
+    .section {
+      padding: 46px 0;
+    }
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .sec-head {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+    .sec-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--orange-hover);
+      margin-bottom: 6px;
+    }
+    .sec-head h2 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .sec-head p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    /* Product Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .cat-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-decoration: none;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .cat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #cbd5e1;
+    }
+    .cat-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #f8fafc;
+      overflow: hidden;
+    }
+    .cat-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .cat-card:hover .cat-img-wrap img {
+      transform: scale(1.04);
+    }
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 31, 68, 0.9);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .cat-badge.hot {
+      background: var(--orange);
+    }
+    .cat-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .cat-body h3 {
+      font-size: 1.01rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .cat-body p {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      flex: 1;
+    }
+    .cat-link {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--orange-hover);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .center-cta {
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    /* Why Join Features */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .feat-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .feat-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--orange-soft);
+      border: 1px solid var(--orange-border);
+      color: var(--orange-hover);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .feat-card h3 {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .feat-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Steps Strip */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .step-item {
+      background: var(--navy-soft);
+      border: 1px solid #dbe6f8;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .step-item h4 {
+      font-size: 0.93rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .step-item p {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Final Navy CTA Banner */
+    .final-banner {
+      background: linear-gradient(135deg, var(--navy) 0%, #153570 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 38px 26px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(11, 31, 68, 0.18);
+    }
+    .final-banner h2 {
+      font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    .final-banner p {
+      color: #cbd5e1;
+      max-width: 520px;
+      margin: 0 auto 22px;
+      font-size: 0.98rem;
+    }
+    .final-sub {
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+
+    /* Footer */
+    footer {
+      padding: 30px 0 88px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .footer-links a, .footer-links button {
+      background: none;
+      border: none;
+      color: var(--navy);
+      font: inherit;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .footer-links a:hover, .footer-links button:hover {
+      color: var(--orange);
+    }
+    .disclaimer {
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.5;
+      color: #64748b;
+      font-size: 0.76rem;
+    }
+
+    /* Sticky Mobile Bottom Bar */
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      box-shadow: 0 -6px 20px rgba(11, 31, 68, 0.08);
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .mobile-sticky-text strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--navy);
+      font-weight: 800;
+    }
+    .mobile-sticky-text span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    /* Privacy Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      z-index: 60;
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-box {
+      background: #ffffff;
+      max-width: 560px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 22px;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.25);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .modal-head h3 {
+      color: var(--navy);
+      font-size: 1.15rem;
+    }
+    .modal-close {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 32px;
+      height: 32px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      color: var(--navy);
+    }
+    .modal-body p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+      .cat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .feat-grid, .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .brand-tag { display: none; }
+      .hero { padding: 18px 0 30px; }
+      .hero-cta-wrap { width: 100%; }
+      .hero-cta-wrap .btn-tg { width: 100%; }
+      .hero-mosaic { gap: 8px; }
+      .mosaic-tag { font-size: 0.58rem; padding: 2px 5px; left: 4px; bottom: 4px; }
+      .section { padding: 34px 0; }
+      .cat-grid { gap: 12px; }
+      .cat-body { padding: 11px 12px 13px; }
+      .cat-body h3 { font-size: 0.92rem; }
+      .cat-body p { font-size: 0.78rem; }
+      .final-banner { padding: 30px 18px; }
+      .final-banner .btn-tg { width: 100%; }
+      .mobile-sticky.visible { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Alert Strip -->
+  <div class="top-strip">
+    🇮🇳 <span>DealDrop India</span> — Rozana Verified Loot Deals &amp; Flash Price Drops (100% Free)
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </span>
+        <span>DealDrop India</span>
+        <span class="brand-tag">Official</span>
+      </a>
+      <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg btn-tg-sm" onclick="trackTelegramJoin('navbar')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+        </svg>
+        Join Telegram
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="live-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Live Deal Alerts • Har Roz Naye Loot Deals
+          </div>
+          <h1>
+            Online Shopping Par Bachao <span class="accent">50%–80%</span> — Sabse Pehle!
+          </h1>
+          <p class="hero-sub">
+            Amazon, Flipkart, Myntra aur top Indian stores ke verified price drops, flash sales aur secret coupons seedha Telegram par paayein — stock khatam hone se pehle.
+          </p>
+
+          <div class="hero-cta-wrap" id="hero-cta">
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg" onclick="trackTelegramJoin('hero')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+              </svg>
+              Free Mein Join Karein
+            </a>
+            <div class="micro-trust">
+              <span>&#10003; 100% Free Forever</span>
+              <span>&#10003; Direct Store Links</span>
+              <span>&#10003; Zero Spam</span>
+            </div>
+          </div>
+
+          <div class="trust-stats">
+            <div class="stat-box">
+              <strong>50–80%</strong>
+              <span>Typical Price Drops</span>
+            </div>
+            <div class="stat-box">
+              <strong>100% Free</strong>
+              <span>Koi Fee Nahi</span>
+            </div>
+            <div class="stat-box">
+              <strong>Instant</strong>
+              <span>Flash Sale Alerts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Starting Visual Mosaic + Telegram Preview Card -->
+        <div class="hero-visual-stack">
+          <div class="hero-mosaic" aria-label="Featured deal categories">
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="mosaic-tile" onclick="trackTelegramJoin('hero_img_fashion')">
+              <img src="assets/fashion.webp" alt="Fashion Deals" width="800" height="800" loading="eager" decoding="async" />
+              <span class="mosaic-tag orange">75% OFF</span>
+            </a>
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="mosaic-tile" onclick="trackTelegramJoin('hero_img_electronics')">
+              <img src="assets/electronics.webp" alt="Electronics Deals" width="800" height="800" loading="eager" decoding="async" />
+              <span class="mosaic-tag">Tech</span>
+            </a>
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="mosaic-tile" onclick="trackTelegramJoin('hero_img_gadgets')">
+              <img src="assets/gadgets.webp" alt="Gadget Deals" width="800" height="800" loading="eager" decoding="async" />
+              <span class="mosaic-tag orange">Loot</span>
+            </a>
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="mosaic-tile" onclick="trackTelegramJoin('hero_img_home')">
+              <img src="assets/home.webp" alt="Home Product Deals" width="800" height="800" loading="eager" decoding="async" />
+              <span class="mosaic-tag">Home</span>
+            </a>
+          </div>
+
+          <aside class="preview-card" aria-label="Sample DealDrop India Telegram alerts">
+            <div class="preview-head">
+              <div class="preview-channel">
+                <div class="preview-avatar">DD</div>
+                <div>
+                  <div class="preview-title">DealDrop India</div>
+                  <div class="preview-handle">@DealDropIndiaHQ</div>
+                </div>
+              </div>
+              <span class="badge-sample">Sample Alerts</span>
+            </div>
+
+            <div class="alert-list">
+              <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="alert-item" onclick="trackTelegramJoin('sample_card_1')">
+                <div>
+                  <div class="alert-name">Wireless ANC Headphones</div>
+                  <div class="alert-meta">Electronics • Flash Price Drop</div>
+                </div>
+                <div class="alert-price">
+                  <span class="price-now">&#8377;1,299</span>
+                  <span class="price-off">68% OFF</span>
+                </div>
+              </a>
+
+              <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="alert-item" onclick="trackTelegramJoin('sample_card_2')">
+                <div>
+                  <div class="alert-name">Branded Street Sneakers</div>
+                  <div class="alert-meta">Fashion • Coupon + Bank Offer</div>
+                </div>
+                <div class="alert-price">
+                  <span class="price-now">&#8377;899</span>
+                  <span class="price-off">70% OFF</span>
+                </div>
+              </a>
+
+              <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="alert-item" onclick="trackTelegramJoin('sample_card_3')">
+                <div>
+                  <div class="alert-name">Coffee Maker &amp; Home Gear</div>
+                  <div class="alert-meta">Home &amp; Kitchen • Limited Stock</div>
+                </div>
+                <div class="alert-price">
+                  <span class="price-now">&#8377;1,499</span>
+                  <span class="price-off">62% OFF</span>
+                </div>
+              </a>
+            </div>
+
+            <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg btn-tg-navy" style="width:100%; padding: 12px 18px; font-size: 0.94rem;" onclick="trackTelegramJoin('sample_card_cta')">
+              Telegram Par Live Deals Dekhein &rarr;
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Categories Showcase -->
+    <section class="section section-alt" id="categories">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Top Deal Categories</span>
+          <h2>Har Category Mein Zabardast Bachat</h2>
+          <p>Apni pasand ki category par tap karein aur DealDrop India join karke aaj ke active offers grab karein.</p>
+        </div>
+
+        <div class="cat-grid">
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="cat-card" onclick="trackTelegramJoin('cat_fashion')">
+            <div class="cat-img-wrap">
+              <img src="assets/fashion.webp" alt="Fashion and Footwear Deals" width="800" height="800" loading="lazy" decoding="async" />
+              <span class="cat-badge hot">Up to 75% OFF</span>
+            </div>
+            <div class="cat-body">
+              <h3>Fashion &amp; Footwear</h3>
+              <p>Branded sneakers, watches, sunglasses aur kapdon par bumper deals.</p>
+              <span class="cat-link">Fashion Deals Paayein &rarr;</span>
+            </div>
+          </a>
+
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="cat-card" onclick="trackTelegramJoin('cat_electronics')">
+            <div class="cat-img-wrap">
+              <img src="assets/electronics.webp" alt="Electronics and Tech Deals" width="800" height="800" loading="lazy" decoding="async" />
+              <span class="cat-badge">Price Drops</span>
+            </div>
+            <div class="cat-body">
+              <h3>Electronics &amp; Audio</h3>
+              <p>Headphones, laptops, smartphones aur smartwatch par sabse kam price.</p>
+              <span class="cat-link">Tech Deals Paayein &rarr;</span>
+            </div>
+          </a>
+
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="cat-card" onclick="trackTelegramJoin('cat_gadgets')">
+            <div class="cat-img-wrap">
+              <img src="assets/gadgets.webp" alt="Smart Gadgets Deals" width="800" height="800" loading="lazy" decoding="async" />
+              <span class="cat-badge hot">Loot Deals</span>
+            </div>
+            <div class="cat-body">
+              <h3>Smart Gadgets</h3>
+              <p>TWS earbuds, power banks, speakers aur daily use tech accessories.</p>
+              <span class="cat-link">Gadget Deals Paayein &rarr;</span>
+            </div>
+          </a>
+
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="cat-card" onclick="trackTelegramJoin('cat_home')">
+            <div class="cat-img-wrap">
+              <img src="assets/home.webp" alt="Home and Kitchen Deals" width="800" height="800" loading="lazy" decoding="async" />
+              <span class="cat-badge">Up to 65% OFF</span>
+            </div>
+            <div class="cat-body">
+              <h3>Home &amp; Kitchen</h3>
+              <p>Coffee makers, smart lamps, air purifiers aur modern homeware.</p>
+              <span class="cat-link">Home Deals Paayein &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="center-cta">
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg" onclick="trackTelegramJoin('categories_cta')">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+            Aaj Ke Best Deals Unlock Karein
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Join Section -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Why DealDrop India</span>
+          <h2>Bina Time Waste Kiye Smart Shopping Karein</h2>
+          <p>Hum poora din price drops aur hidden coupon codes track karte hain taake aapko sirf asli value deals milein.</p>
+        </div>
+
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h3>100% Verified Discounts</h3>
+            <p>Hum price history check karke hi deal share karte hain — koi fake MRP trick nahi.</p>
+          </div>
+
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>Sabse Pehle Flash Alerts</h3>
+            <p>Sabse bade loot deals kuch hi minutes mein out-of-stock ho jate hain. Telegram par turant notification milta hai.</p>
+          </div>
+
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <h3>Official Store Se Checkout</h3>
+            <p>Har link aapko seedha trusted Indian shopping websites par le jata hai jahan se aap normally order karte hain.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <div>
+              <h4>Join Telegram Dabao</h4>
+              <p>Ek tap mein @DealDropIndiaHQ Telegram mein khul jayega.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <div>
+              <h4>Alerts On Rakho</h4>
+              <p>Lightning deals aur coupon drops time par pakdein.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <div>
+              <h4>Order Karo &amp; Bachao</h4>
+              <p>Trusted Indian stores se kam daam par shopping karein.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Conversion CTA -->
+    <section class="section" style="padding-top: 8px;">
+      <div class="container">
+        <div class="final-banner">
+          <h2>Aaj Ki Top Price Drops Miss Mat Karein!</h2>
+          <p>
+            Abhi <strong>DealDrop India</strong> Telegram join karein — bilkul free, instant alerts, aur har roz handpicked deals.
+          </p>
+          <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg" onclick="trackTelegramJoin('final_banner')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+            Abhi @DealDropIndiaHQ Join Karein
+          </a>
+          <div class="final-sub">Free to join &bull; Zero spam &bull; Jab chahein leave kar sakte hain</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer">Official Telegram</a>
+        <a href="./privacy.html" onclick="openPrivacyModal(event)">Privacy Policy &amp; Disclaimer</a>
+      </div>
+      <p class="disclaimer">
+        &copy; <span id="year">2026</span> DealDrop India. Hum third-party Indian stores ke publicly available discounts aur offers share karte hain.
+        Prices, coupons aur stock availability kabhi bhi badal sakte hain. Kuch shared links affiliate links ho sakte hain bina aapke extra charge ke.
+        Yeh website Meta Platforms, Facebook, Instagram ya Telegram se affiliated nahi hai.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="mobile-sticky" id="mobileSticky">
+    <div class="mobile-sticky-text">
+      <strong>DealDrop India</strong>
+      <span>Free Daily Shopping Deals</span>
+    </div>
+    <a href="https://t.me/DealDropIndiaHQ" target="_blank" rel="noopener noreferrer" class="btn-tg btn-tg-sm" onclick="trackTelegramJoin('mobile_sticky')">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+      </svg>
+      Join Free
+    </a>
+  </div>
+
+  <!-- Privacy Modal (Fallback for standalone preview) -->
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Privacy Policy &amp; Disclaimer</h3>
+        <button class="modal-close" type="button" aria-label="Close" onclick="closePrivacyModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>DealDrop India</strong> popular Indian online stores ke publicly available shopping deals, coupons aur price-drop alerts Telegram (t.me/DealDropIndiaHQ) par share karta hai.</p>
+        <p>Yeh page koi password, payment details ya personal form collect nahi karta. Advertising pixels (agar enabled ho) sirf anonymous page views aur button clicks measure karte hain.</p>
+        <p>Prices aur stock availability third-party retailers ke control mein hoti hai aur kabhi bhi badal sakti hai. Kuch links affiliate links ho sakte hain bina kisi extra cost ke.</p>
+        <p>DealDrop India independent hai aur Meta Platforms, Facebook, Instagram ya Telegram se affiliated nahi hai.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Show mobile sticky CTA once user scrolls past hero CTA
+    (function () {
+      var sticky = document.getElementById("mobileSticky");
+      var heroCta = document.getElementById("hero-cta");
+      if (!sticky || !heroCta || !("IntersectionObserver" in window)) return;
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          sticky.classList.toggle("visible", !entry.isIntersecting && window.scrollY > 120);
+        });
+      }, { threshold: 0.1 });
+      observer.observe(heroCta);
+    })();
+
+    function openPrivacyModal(e) {
+      if (window.location.protocol === "file:" || window.location.protocol === "about:" || window.location.hostname === "") {
+        e.preventDefault();
+        document.getElementById("privacyModal").classList.add("open");
+      }
+    }
+
+    function closePrivacyModal() {
+      document.getElementById("privacyModal").classList.remove("open");
+    }
+
+    document.getElementById("privacyModal").addEventListener("click", function (e) {
+      if (e.target === this) closePrivacyModal();
+    });
+  </script>
+</body>
+</html>
